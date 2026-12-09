@@ -118,6 +118,22 @@ window.PAINTING_WORKS = [
     ]
   },
   {
+    "title": "Spinnenvogel",
+    "medium": "acryl und tinte auf Leinwand",
+    "dimensions": "30 x 40 cm",
+    "availability": "",
+    "text": "",
+    "images": [
+      "../images/painting/spinnenvogel/main-20261209101613-01.webp"
+    ],
+    "navColor": "#7f756d",
+    "shareId": "spinnenvogel",
+    "details": [
+      "../images/painting/spinnenvogel/detail-20261209101613-01.webp",
+      "../images/painting/spinnenvogel/detail-20261209101613-02.webp"
+    ]
+  },
+  {
     "title": "Untitled (Bär), 2024",
     "medium": "acrylic, ink on paper",
     "dimensions": "30 × 41 cm",
@@ -205,21 +221,5 @@ window.PAINTING_WORKS = [
     ],
     "shareId": "koepfe",
     "layout": "portrait"
-  },
-  {
-    "title": "Spinnenvogel",
-    "medium": "acryl und tinte auf Leinwand",
-    "dimensions": "30 x 40 cm",
-    "availability": "",
-    "text": "",
-    "images": [
-      "../images/painting/spinnenvogel/main-20261209101613-01.webp"
-    ],
-    "navColor": "#7f756d",
-    "shareId": "spinnenvogel",
-    "details": [
-      "../images/painting/spinnenvogel/detail-20261209101613-01.webp",
-      "../images/painting/spinnenvogel/detail-20261209101613-02.webp"
-    ]
   }
 ];
